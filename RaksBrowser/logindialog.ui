@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>LoginDialog</class>
+ <widget class="QDialog" name="LoginDialog">
+  <property name="windowTitle">
+   <string>Login</string>
+  </property>
+  <layout class="QVBoxLayout">
+    <item>
+      <widget class="QLineEdit" name="emailInput">
+        <property name="placeholderText"><string>Email</string></property>
+      </widget>
+    </item>
+    <item>
+      <widget class="QLineEdit" name="passwordInput">
+        <property name="echoMode"><enum>QLineEdit::Password</enum></property>
+        <property name="placeholderText"><string>Password</string></property>
+      </widget>
+    </item>
+    <item>
+      <widget class="QPushButton" name="loginButton">
+        <property name="text"><string>Login</string></property>
+      </widget>
+    </item>
+    <item>
+      <widget class="QPushButton" name="signupButton">
+        <property name="text"><string>Sign Up</string></property>
+      </widget>
+    </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>HistoryDialog</class>
+ <widget class="QDialog" name="HistoryDialog">
+  <property name="windowTitle">
+   <string>Browsing History</string>
+  </property>
+  <layout class="QVBoxLayout">
+    <item>
+      <widget class="QListWidget" name="historyList"/>
+    </item>
+    <item>
+      <widget class="QPushButton" name="closeButton">
+        <property name="text"><string>Close</string></property>
+      </widget>
+    </item>
+  </layout>
+ </widget>
+</ui>

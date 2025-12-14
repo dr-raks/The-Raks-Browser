@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1024</width>
+    <height>768</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Raks Browser</string>
+  </property>
+
+  <!-- Central widget: BrowserWindow will be set from C++ -->
+  <widget class="QWidget" name="centralwidget"/>
+
+  <!-- Menu bar -->
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1024</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <addaction name="menuHistory"/>
+   <addaction name="menuAccount"/>
+  </widget>
+
+  <!-- Status bar -->
+  <widget class="QStatusBar" name="statusbar"/>
+
+  <!-- History menu -->
+  <widget class="QMenu" name="menuHistory">
+   <property name="title">
+    <string>History</string>
+   </property>
+   <addaction name="actionHistory"/>
+  </widget>
+
+  <!-- Account menu -->
+  <widget class="QMenu" name="menuAccount">
+   <property name="title">
+    <string>Account</string>
+   </property>
+   <addaction name="actionSavedCredentials"/>
+   <addaction name="actionChangePassword"/>
+   <addaction name="actionLogout"/>
+  </widget>
+
+  <!-- Actions MUST be inside QMainWindow (NOT at <ui> level) -->
+  <action name="actionHistory">
+   <property name="text">
+    <string>Show History</string>
+   </property>
+  </action>
+
+  <action name="actionSavedCredentials">
+   <property name="text">
+    <string>Saved Credentials</string>
+   </property>
+  </action>
+
+  <action name="actionChangePassword">
+   <property name="text">
+    <string>Change Password</string>
+   </property>
+  </action>
+
+  <action name="actionLogout">
+   <property name="text">
+    <string>Logout</string>
+   </property>
+  </action>
+
+ </widget>
+
+ <resources/>
+ <connections/>
+</ui>

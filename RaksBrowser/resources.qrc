@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>raks_browser_logo.png.png</file>
+    </qresource>
+</RCC>
